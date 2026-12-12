@@ -1,0 +1,186 @@
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style the entire page */
+body {
+    background-color: #f5eee4;
+    font-family: Georgia, serif;
+    color: #403329;
+    text-align: center;
+}
+
+/* Style the header */
+header {
+    background-color: #8f2929;
+    color: #fff8e9;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    color: #fff8e9;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Navigation menu */
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    display: inline-block;
+    color: #fff8e9;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 15px;
+    margin: 5px;
+    border: 1px solid #d8b88b;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #a64a3e;
+}
+
+/* Style the main sections */
+section {
+    max-width: 850px;
+    width: 85%;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #fffaf2;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(75, 48, 30, 0.15);
+}
+
+/* Style headings */
+h2 {
+    color: #922f2f;
+    font-size: 26px;
+    margin: 25px 0 15px;
+}
+
+h3 {
+    color: #a66b26;
+    font-size: 21px;
+    margin: 25px 0 15px;
+}
+
+/* Style paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Style photographs */
+img {
+    width: 85%;
+    max-width: 650px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+    margin: 15px auto;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Style photograph captions */
+.photo-credit {
+    font-size: 13px;
+    color: #74675b;
+    margin-bottom: 30px;
+}
+
+/* Style unordered list */
+ul {
+    list-style: square;
+    margin: 15px auto 30px;
+    padding: 20px 20px 20px 45px;
+    width: 75%;
+    background-color: #f5e5d1;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* Style horizontal divider */
+hr {
+    border: 0;
+    border-top: 2px solid #d8b88b;
+    margin: 35px 0;
+}
+
+/* Style photograph references */
+.photo-references {
+    text-align: left;
+    padding: 20px 20px 20px 45px;
+    overflow-wrap: anywhere;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.photo-references li {
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* Style footer */
+footer {
+    background-color: #403329;
+    color: #fff8e9;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+/* Improve smaller screen display */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    section {
+        width: 85%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    ul {
+        width: auto;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .photo-references {
+        padding: 15px 15px 15px 35px;
+    }
+}
